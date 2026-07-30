@@ -1,0 +1,6 @@
+{
+  "name": "ANNAI Smart Ration Dispenser",
+  "description": "Command Center for IoT Solar/Hybrid Smart Ration Dispenser (Uni-Flow Carousel, LoRa/BLE, TNPDS Smart Card, Offline Sync & District God View).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
